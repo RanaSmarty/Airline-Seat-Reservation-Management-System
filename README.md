@@ -61,8 +61,7 @@ Data will be stored using file handling to ensure that important records remain 
 ## 🛠️ Technologies & Concepts
 
 | Technology / Concept | Purpose |
-
-|---|---|
+| --- | --- |
 | C Programming | Core development language |
 | Structures (`struct`) | Record management |
 | Functions | Modular programming |
